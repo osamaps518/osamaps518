@@ -15,7 +15,7 @@
 
 ---
 
-I build backend systems in Python: APIs, data models, and the tests and pipelines that keep them working. I contribute to **[Advanced Alchemy](https://github.com/litestar-org/advanced-alchemy)**, the SQLAlchemy toolkit for Litestar and FastAPI, and most of what I build for myself is Arabic-first, which keeps leading me into search problems.
+I build backend systems in Python: APIs, data models, and the tests and pipelines that keep them working. I contribute to the Litestar ecosystem: **[Advanced Alchemy](https://github.com/litestar-org/advanced-alchemy)**, the SQLAlchemy toolkit for Litestar and FastAPI, and **[pytest-databases](https://github.com/litestar-org/pytest-databases)**, real databases as pytest fixtures. Most of what I build for myself is Arabic-first, which keeps leading me into search problems.
 
 **Open to backend engineering roles.**
 
@@ -29,6 +29,12 @@ I build backend systems in Python: APIs, data models, and the tests and pipeline
 | [#839](https://github.com/litestar-org/advanced-alchemy/pull/839), [#840](https://github.com/litestar-org/advanced-alchemy/pull/840) | **Oracle & SQL Server errors.** Classified constraint violations into `DuplicateKeyError` and `ForeignKeyError` instead of generic `IntegrityError`, tested against Oracle 23ai and SQL Server 2022. |
 | [#869](https://github.com/litestar-org/advanced-alchemy/pull/869) | **Litestar query services.** Fixed service providers failing requests for query and async read services, with typed overloads. |
 | [#865](https://github.com/litestar-org/advanced-alchemy/pull/865) | **Cache protocols.** Exported cache-region protocols on the public API. |
+
+**[pytest-databases](https://github.com/litestar-org/pytest-databases)** · 1 merged pull request
+
+| PR | What changed |
+| --- | --- |
+| [#201](https://github.com/litestar-org/pytest-databases/pull/201) | **Worker-isolated SQLite & DuckDB fixtures.** Gave each pytest-xdist worker its own database file in a self-cleaning temp directory, fixing lock errors and cross-test data from workers sharing one single-writer file. |
 
 ## Projects
 
