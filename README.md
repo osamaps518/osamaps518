@@ -13,8 +13,7 @@
 </p>
 
 ---
-
-I build backend systems in Python: APIs, data models, and the tests and pipelines that keep them working. I contribute to the Litestar ecosystem: **[Advanced Alchemy](https://github.com/litestar-org/advanced-alchemy)**, the SQLAlchemy toolkit for Litestar and FastAPI, and **[pytest-databases](https://github.com/litestar-org/pytest-databases)**, real databases as pytest fixtures. Most of what I build for myself is Arabic-first, which keeps leading me into search problems.
+Software engineer and Computer Science graduate with a backend focus. Built and deployed a full-stack marketplace with Arabic semantic search using Python and TypeScript. Contributed six merged pull requests to Python libraries in the Litestar ecosystem. Working with an unfamiliar tech stack, led a team of three to third place in a 24-hour hackathon by building a Zakah estimator for Sure, an open-source finance app. Independently extended the estimator to flag unpaid amounts from prior years and let users preview and correct past calculations.
 
 **Open to backend engineering roles.**
 
